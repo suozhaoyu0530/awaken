@@ -1,0 +1,22 @@
+[package]
+name = "awaken"
+version = "0.1.0"
+edition = "2024"
+
+[profile.dev]
+incremental = true
+opt-level = 1
+debug = true
+overflow-checks = true
+lto = "off"
+
+[profile.release]
+opt-level = 3
+debug = false
+overflow-checks = false
+lto = "thin"
+codegen-units = 1
+panic = "abort"
+
+[dependencies]
+wasmtime = "36.0"
