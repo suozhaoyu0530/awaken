@@ -20,3 +20,4 @@ panic = "abort"
 
 [dependencies]
 wasmtime = "36.0"
+wasmparser = "0.237"
